@@ -1,0 +1,10 @@
+Site da Move Experience - ADS Agência Digital & Sites
+
+index.html  página do site
+css/        visual e animações
+js/         rolagem, horários e efeitos
+img/        fotos, logo e ilustração
+fontes/     letras usadas no site
+
+Para ver no computador: extraia o zip e abra o index.html.
+Para colocar no ar: envie a pasta inteira (Vercel, Netlify ou hospedagem), mantendo as subpastas.
